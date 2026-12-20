@@ -3310,7 +3310,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "00914a64-e629-4ff4-8ca4-e712512a3dd3")
-		(property "Reference" "D15"
+		(property "Reference" "D14"
 			(at 303.53 41.9099 90)
 			(effects
 				(font
@@ -3382,7 +3382,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D15")
+					(reference "D14")
 					(unit 1)
 				)
 			)
@@ -3738,7 +3738,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "09f79c5e-5afe-4c75-a879-e4a91c3675c8")
-		(property "Reference" "D34"
+		(property "Reference" "D33"
 			(at 100.33 85.0899 90)
 			(effects
 				(font
@@ -3810,7 +3810,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D34")
+					(reference "D33")
 					(unit 1)
 				)
 			)
@@ -3826,7 +3826,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0c99357c-3939-4002-b696-635ebd0edb6e")
-		(property "Reference" "D18"
+		(property "Reference" "D17"
 			(at 80.01 63.4999 90)
 			(effects
 				(font
@@ -3898,7 +3898,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D18")
+					(reference "D17")
 					(unit 1)
 				)
 			)
@@ -3982,7 +3982,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0ff751d7-e13c-4919-82cc-32acc12a0e36")
-		(property "Reference" "D66"
+		(property "Reference" "D65"
 			(at 161.29 128.2699 90)
 			(effects
 				(font
@@ -4054,7 +4054,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D66")
+					(reference "D65")
 					(unit 1)
 				)
 			)
@@ -4138,7 +4138,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "122c8320-a1c2-485f-9821-697bd2c7404c")
-		(property "Reference" "D41"
+		(property "Reference" "D40"
 			(at 242.57 85.0899 90)
 			(effects
 				(font
@@ -4210,7 +4210,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D41")
+					(reference "D40")
 					(unit 1)
 				)
 			)
@@ -4430,7 +4430,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "17752d8d-caae-404f-8328-3900e3df968c")
-		(property "Reference" "D38"
+		(property "Reference" "D37"
 			(at 181.61 85.0899 90)
 			(effects
 				(font
@@ -4502,7 +4502,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D38")
+					(reference "D37")
 					(unit 1)
 				)
 			)
@@ -4518,7 +4518,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "188bb63b-deae-47a9-8021-345b3cec5131")
-		(property "Reference" "D52"
+		(property "Reference" "D51"
 			(at 161.29 106.6799 90)
 			(effects
 				(font
@@ -4590,7 +4590,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D52")
+					(reference "D51")
 					(unit 1)
 				)
 			)
@@ -4606,7 +4606,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "19460314-cebb-4735-b32a-7bafda35c318")
-		(property "Reference" "D67"
+		(property "Reference" "D66"
 			(at 181.61 128.2699 90)
 			(effects
 				(font
@@ -4678,7 +4678,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D67")
+					(reference "D66")
 					(unit 1)
 				)
 			)
@@ -4694,7 +4694,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1d0702bd-251a-4541-8292-768c4c970264")
-		(property "Reference" "D26"
+		(property "Reference" "D25"
 			(at 242.57 63.4999 90)
 			(effects
 				(font
@@ -4766,7 +4766,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D26")
+					(reference "D25")
 					(unit 1)
 				)
 			)
@@ -4918,7 +4918,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "22924167-1959-45d4-8a34-2cce85bda4e5")
-		(property "Reference" "D59"
+		(property "Reference" "D58"
 			(at 341.63 106.6799 90)
 			(effects
 				(font
@@ -4990,7 +4990,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D59")
+					(reference "D58")
 					(unit 1)
 				)
 			)
@@ -5006,7 +5006,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "236937cd-c735-4f23-b609-0d6c5fab3483")
-		(property "Reference" "D82"
+		(property "Reference" "D81"
 			(at 323.85 149.8599 90)
 			(effects
 				(font
@@ -5078,7 +5078,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D82")
+					(reference "D81")
 					(unit 1)
 				)
 			)
@@ -5162,7 +5162,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "240057b3-eb8a-4926-88d0-f3d53ec67074")
-		(property "Reference" "D12"
+		(property "Reference" "D11"
 			(at 242.57 41.9099 90)
 			(effects
 				(font
@@ -5234,7 +5234,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D12")
+					(reference "D11")
 					(unit 1)
 				)
 			)
@@ -5318,7 +5318,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "249dfe7f-77f1-4a61-ad3f-6bd9a0dc0c0a")
-		(property "Reference" "D3"
+		(property "Reference" "D2"
 			(at 59.69 41.9099 90)
 			(effects
 				(font
@@ -5390,7 +5390,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D3")
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -5474,7 +5474,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "291c4b33-3968-4878-b89e-c21d880f8a6a")
-		(property "Reference" "D60"
+		(property "Reference" "D59"
 			(at 39.37 128.2699 90)
 			(effects
 				(font
@@ -5546,7 +5546,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D60")
+					(reference "D59")
 					(unit 1)
 				)
 			)
@@ -5562,7 +5562,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "295a1e2e-bded-4929-b4a9-2828007c6187")
-		(property "Reference" "D4"
+		(property "Reference" "D3"
 			(at 80.01 41.9099 90)
 			(effects
 				(font
@@ -5634,7 +5634,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D4")
+					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -5786,7 +5786,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2bddf49d-e441-4096-8706-2a986cea7134")
-		(property "Reference" "D72"
+		(property "Reference" "D71"
 			(at 323.85 128.2699 90)
 			(effects
 				(font
@@ -5858,7 +5858,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D72")
+					(reference "D71")
 					(unit 1)
 				)
 			)
@@ -5874,7 +5874,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2c91b859-2d2e-43b8-abce-9187854159d0")
-		(property "Reference" "D48"
+		(property "Reference" "D47"
 			(at 80.01 106.6799 90)
 			(effects
 				(font
@@ -5946,7 +5946,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D48")
+					(reference "D47")
 					(unit 1)
 				)
 			)
@@ -5962,7 +5962,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2d79046b-2908-40c4-a2a5-8c571812d9f5")
-		(property "Reference" "D16"
+		(property "Reference" "D15"
 			(at 39.37 63.4999 90)
 			(effects
 				(font
@@ -6034,7 +6034,7 @@
 		(instances
 			(project ""
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D16")
+					(reference "D15")
 					(unit 1)
 				)
 			)
@@ -6050,7 +6050,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2f0fd512-d951-43cb-ab2f-de9f2e56dfcf")
-		(property "Reference" "D70"
+		(property "Reference" "D69"
 			(at 242.57 128.2699 90)
 			(effects
 				(font
@@ -6122,7 +6122,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D70")
+					(reference "D69")
 					(unit 1)
 				)
 			)
@@ -6138,7 +6138,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2fb277e1-56ff-4b42-bf56-c80e182baf23")
-		(property "Reference" "D7"
+		(property "Reference" "D6"
 			(at 140.97 41.9099 90)
 			(effects
 				(font
@@ -6210,7 +6210,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D7")
+					(reference "D6")
 					(unit 1)
 				)
 			)
@@ -6362,7 +6362,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "364bd9a4-06ca-4f64-92d1-7f0999da1134")
-		(property "Reference" "D51"
+		(property "Reference" "D50"
 			(at 140.97 106.6799 90)
 			(effects
 				(font
@@ -6434,7 +6434,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D51")
+					(reference "D50")
 					(unit 1)
 				)
 			)
@@ -6450,7 +6450,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "36edf840-4c48-4b41-888b-b54cb5150591")
-		(property "Reference" "D9"
+		(property "Reference" "D8"
 			(at 181.61 41.9099 90)
 			(effects
 				(font
@@ -6522,7 +6522,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D9")
+					(reference "D8")
 					(unit 1)
 				)
 			)
@@ -6538,7 +6538,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "374c70c2-6430-4b83-a855-a5660b8df95c")
-		(property "Reference" "D74"
+		(property "Reference" "D73"
 			(at 39.37 149.8599 90)
 			(effects
 				(font
@@ -6610,7 +6610,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D74")
+					(reference "D73")
 					(unit 1)
 				)
 			)
@@ -6626,7 +6626,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "37c86619-558a-42e6-a24f-501e5a49a418")
-		(property "Reference" "D22"
+		(property "Reference" "D21"
 			(at 161.29 63.4999 90)
 			(effects
 				(font
@@ -6698,7 +6698,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D22")
+					(reference "D21")
 					(unit 1)
 				)
 			)
@@ -6714,7 +6714,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "391a2ca8-d34a-4119-9306-4955dee9c504")
-		(property "Reference" "D58"
+		(property "Reference" "D57"
 			(at 323.85 106.6799 90)
 			(effects
 				(font
@@ -6786,7 +6786,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D58")
+					(reference "D57")
 					(unit 1)
 				)
 			)
@@ -6938,7 +6938,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3cbdc739-97e1-4ef8-aadb-6711a09b6db0")
-		(property "Reference" "D57"
+		(property "Reference" "D56"
 			(at 262.89 106.6799 90)
 			(effects
 				(font
@@ -7010,7 +7010,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D57")
+					(reference "D56")
 					(unit 1)
 				)
 			)
@@ -7026,7 +7026,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3cf663fc-0e58-4da2-9ab2-d91ab9ac2d76")
-		(property "Reference" "D68"
+		(property "Reference" "D67"
 			(at 201.93 128.2699 90)
 			(effects
 				(font
@@ -7098,7 +7098,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D68")
+					(reference "D67")
 					(unit 1)
 				)
 			)
@@ -7114,7 +7114,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3e106640-d7d3-4ed9-8e4c-82bb6a2c7f9b")
-		(property "Reference" "D13"
+		(property "Reference" "D12"
 			(at 262.89 41.9099 90)
 			(effects
 				(font
@@ -7186,7 +7186,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D13")
+					(reference "D12")
 					(unit 1)
 				)
 			)
@@ -7202,7 +7202,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3ea95608-23d2-4dee-a487-10dacf4e86c9")
-		(property "Reference" "D79"
+		(property "Reference" "D78"
 			(at 262.89 149.8599 90)
 			(effects
 				(font
@@ -7274,7 +7274,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D79")
+					(reference "D78")
 					(unit 1)
 				)
 			)
@@ -7290,7 +7290,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "44370150-1336-4503-bea0-7aba9d3cdc91")
-		(property "Reference" "D56"
+		(property "Reference" "D55"
 			(at 242.57 106.6799 90)
 			(effects
 				(font
@@ -7362,7 +7362,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D56")
+					(reference "D55")
 					(unit 1)
 				)
 			)
@@ -7378,7 +7378,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "44534ed9-596c-414f-86ce-6fb199588cde")
-		(property "Reference" "D55"
+		(property "Reference" "D54"
 			(at 222.25 106.6799 90)
 			(effects
 				(font
@@ -7450,7 +7450,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D55")
+					(reference "D54")
 					(unit 1)
 				)
 			)
@@ -7534,7 +7534,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "46242781-eeda-48b5-8ec0-c3783188586d")
-		(property "Reference" "D44"
+		(property "Reference" "D43"
 			(at 323.85 85.0899 90)
 			(effects
 				(font
@@ -7606,7 +7606,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D44")
+					(reference "D43")
 					(unit 1)
 				)
 			)
@@ -7826,7 +7826,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4bdefe5b-98d1-4bc0-bcfa-85878d59c0b1")
-		(property "Reference" "D80"
+		(property "Reference" "D79"
 			(at 283.21 149.8599 90)
 			(effects
 				(font
@@ -7898,7 +7898,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D80")
+					(reference "D79")
 					(unit 1)
 				)
 			)
@@ -7914,7 +7914,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4c0dc96c-bac0-49c6-8838-f67b804c03b2")
-		(property "Reference" "D83"
+		(property "Reference" "D82"
 			(at 341.63 149.8599 90)
 			(effects
 				(font
@@ -7986,7 +7986,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D83")
+					(reference "D82")
 					(unit 1)
 				)
 			)
@@ -8070,7 +8070,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5176309a-9a0f-4daf-b1fb-654c284f1bb1")
-		(property "Reference" "D81"
+		(property "Reference" "D80"
 			(at 303.53 149.8599 90)
 			(effects
 				(font
@@ -8142,7 +8142,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D81")
+					(reference "D80")
 					(unit 1)
 				)
 			)
@@ -8158,7 +8158,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "53bf53e9-246a-4568-aa82-39107f71b15d")
-		(property "Reference" "D17"
+		(property "Reference" "D16"
 			(at 59.69 63.4999 90)
 			(effects
 				(font
@@ -8230,7 +8230,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D17")
+					(reference "D16")
 					(unit 1)
 				)
 			)
@@ -8382,7 +8382,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5f4115c9-7b29-4a6e-8b0d-2663663e54e8")
-		(property "Reference" "D73"
+		(property "Reference" "D72"
 			(at 341.63 128.2699 90)
 			(effects
 				(font
@@ -8454,7 +8454,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D73")
+					(reference "D72")
 					(unit 1)
 				)
 			)
@@ -8674,7 +8674,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "63c7b358-6c32-43bd-a18a-b6fdbe37639b")
-		(property "Reference" "D20"
+		(property "Reference" "D19"
 			(at 120.65 63.4999 90)
 			(effects
 				(font
@@ -8746,7 +8746,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D20")
+					(reference "D19")
 					(unit 1)
 				)
 			)
@@ -8762,7 +8762,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "64d7d1ee-d1a9-4b8d-a62c-503bbbde5916")
-		(property "Reference" "D53"
+		(property "Reference" "D52"
 			(at 181.61 106.6799 90)
 			(effects
 				(font
@@ -8834,7 +8834,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D53")
+					(reference "D52")
 					(unit 1)
 				)
 			)
@@ -9054,7 +9054,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6c3d505f-3903-4c30-a4e1-ac9b27195648")
-		(property "Reference" "D2"
+		(property "Reference" "D1"
 			(at 39.37 41.9099 90)
 			(effects
 				(font
@@ -9126,7 +9126,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D2")
+					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -9210,7 +9210,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6e687a2a-61ce-4199-8446-724c01e2fc3b")
-		(property "Reference" "D14"
+		(property "Reference" "D13"
 			(at 283.21 41.9099 90)
 			(effects
 				(font
@@ -9282,7 +9282,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D14")
+					(reference "D13")
 					(unit 1)
 				)
 			)
@@ -9298,7 +9298,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6edadf45-9929-4ac8-9fb7-411931369e0e")
-		(property "Reference" "D25"
+		(property "Reference" "D24"
 			(at 222.25 63.4999 90)
 			(effects
 				(font
@@ -9370,7 +9370,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D25")
+					(reference "D24")
 					(unit 1)
 				)
 			)
@@ -9386,7 +9386,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6f776656-ccf5-40b5-b46d-a05d80041df6")
-		(property "Reference" "D47"
+		(property "Reference" "D46"
 			(at 59.69 106.6799 90)
 			(effects
 				(font
@@ -9458,7 +9458,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D47")
+					(reference "D46")
 					(unit 1)
 				)
 			)
@@ -9542,7 +9542,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "718ceb8d-a3c0-4afd-9af2-aa52d13731ea")
-		(property "Reference" "D71"
+		(property "Reference" "D70"
 			(at 303.53 128.2699 90)
 			(effects
 				(font
@@ -9614,7 +9614,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D71")
+					(reference "D70")
 					(unit 1)
 				)
 			)
@@ -9698,7 +9698,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "74e0ddce-faa3-4d30-a9f4-20afb18b5281")
-		(property "Reference" "D11"
+		(property "Reference" "D10"
 			(at 222.25 41.9099 90)
 			(effects
 				(font
@@ -9770,7 +9770,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D11")
+					(reference "D10")
 					(unit 1)
 				)
 			)
@@ -9786,7 +9786,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "76aba09f-05f4-42d6-b524-06b05c1477d7")
-		(property "Reference" "D63"
+		(property "Reference" "D62"
 			(at 100.33 128.2699 90)
 			(effects
 				(font
@@ -9858,7 +9858,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D63")
+					(reference "D62")
 					(unit 1)
 				)
 			)
@@ -10010,7 +10010,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7b60d8a2-e74d-4442-8bd4-1437d032e047")
-		(property "Reference" "D75"
+		(property "Reference" "D74"
 			(at 59.69 149.8599 90)
 			(effects
 				(font
@@ -10082,7 +10082,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D75")
+					(reference "D74")
 					(unit 1)
 				)
 			)
@@ -10166,7 +10166,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7fad9b5b-32d0-468a-a9b4-513cba07ff19")
-		(property "Reference" "D46"
+		(property "Reference" "D45"
 			(at 39.37 106.6799 90)
 			(effects
 				(font
@@ -10238,7 +10238,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D46")
+					(reference "D45")
 					(unit 1)
 				)
 			)
@@ -10322,7 +10322,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "800ba4e9-e9b3-46c1-85ff-c0ffa800374d")
-		(property "Reference" "D45"
+		(property "Reference" "D44"
 			(at 341.63 85.0899 90)
 			(effects
 				(font
@@ -10394,7 +10394,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D45")
+					(reference "D44")
 					(unit 1)
 				)
 			)
@@ -10546,7 +10546,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "85067152-f9a3-4f1e-89b0-0f70b379de5f")
-		(property "Reference" "D19"
+		(property "Reference" "D18"
 			(at 100.33 63.4999 90)
 			(effects
 				(font
@@ -10618,7 +10618,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D19")
+					(reference "D18")
 					(unit 1)
 				)
 			)
@@ -10770,7 +10770,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8ff298eb-836d-4076-8f43-0a32ac7278cf")
-		(property "Reference" "D64"
+		(property "Reference" "D63"
 			(at 120.65 128.2699 90)
 			(effects
 				(font
@@ -10842,7 +10842,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D64")
+					(reference "D63")
 					(unit 1)
 				)
 			)
@@ -10926,7 +10926,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9cb91c67-d5ad-40c3-a010-1fac3efe56f1")
-		(property "Reference" "D36"
+		(property "Reference" "D35"
 			(at 140.97 85.0899 90)
 			(effects
 				(font
@@ -10998,7 +10998,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D36")
+					(reference "D35")
 					(unit 1)
 				)
 			)
@@ -11082,7 +11082,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9de6057c-bd40-4c8b-9aec-0b0a456ae408")
-		(property "Reference" "D61"
+		(property "Reference" "D60"
 			(at 59.69 128.2699 90)
 			(effects
 				(font
@@ -11154,7 +11154,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D61")
+					(reference "D60")
 					(unit 1)
 				)
 			)
@@ -11170,7 +11170,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9e07de43-3d4f-4638-bc31-95715b6474f0")
-		(property "Reference" "D69"
+		(property "Reference" "D68"
 			(at 222.25 128.2699 90)
 			(effects
 				(font
@@ -11242,7 +11242,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D69")
+					(reference "D68")
 					(unit 1)
 				)
 			)
@@ -11258,7 +11258,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9f280aa4-5d29-47d6-9436-5fa85768b1ae")
-		(property "Reference" "D10"
+		(property "Reference" "D9"
 			(at 201.93 41.9099 90)
 			(effects
 				(font
@@ -11330,7 +11330,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D10")
+					(reference "D9")
 					(unit 1)
 				)
 			)
@@ -11482,7 +11482,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a5ff50e6-4926-40de-96b0-9eaea581ae6c")
-		(property "Reference" "D54"
+		(property "Reference" "D53"
 			(at 201.93 106.6799 90)
 			(effects
 				(font
@@ -11554,7 +11554,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D54")
+					(reference "D53")
 					(unit 1)
 				)
 			)
@@ -11638,7 +11638,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a8047899-2375-4630-8814-379cad0642b5")
-		(property "Reference" "D50"
+		(property "Reference" "D49"
 			(at 120.65 106.6799 90)
 			(effects
 				(font
@@ -11710,7 +11710,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D50")
+					(reference "D49")
 					(unit 1)
 				)
 			)
@@ -11726,7 +11726,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a8386c87-7731-4e41-b8e4-24ea1205cdf8")
-		(property "Reference" "D6"
+		(property "Reference" "D5"
 			(at 120.65 41.9099 90)
 			(effects
 				(font
@@ -11798,7 +11798,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D6")
+					(reference "D5")
 					(unit 1)
 				)
 			)
@@ -11814,7 +11814,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a9779ac0-1268-4a74-bcd4-11c6f5b9fa3c")
-		(property "Reference" "D40"
+		(property "Reference" "D39"
 			(at 222.25 85.0899 90)
 			(effects
 				(font
@@ -11886,7 +11886,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D40")
+					(reference "D39")
 					(unit 1)
 				)
 			)
@@ -12038,7 +12038,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ac0e8d6d-1dfe-4ba2-abc5-c3a69373b733")
-		(property "Reference" "D49"
+		(property "Reference" "D48"
 			(at 100.33 106.6799 90)
 			(effects
 				(font
@@ -12110,7 +12110,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D49")
+					(reference "D48")
 					(unit 1)
 				)
 			)
@@ -12262,7 +12262,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b448f270-ab64-4cca-bd9e-823ca14e269e")
-		(property "Reference" "D62"
+		(property "Reference" "D61"
 			(at 80.01 128.2699 90)
 			(effects
 				(font
@@ -12334,7 +12334,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D62")
+					(reference "D61")
 					(unit 1)
 				)
 			)
@@ -12350,7 +12350,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b5d72c47-3301-4fe1-903a-1909fd66f6f1")
-		(property "Reference" "D35"
+		(property "Reference" "D34"
 			(at 120.65 85.0899 90)
 			(effects
 				(font
@@ -12422,7 +12422,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D35")
+					(reference "D34")
 					(unit 1)
 				)
 			)
@@ -12438,7 +12438,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b6403d0c-655f-4961-b0a6-f131f8feb9d4")
-		(property "Reference" "D31"
+		(property "Reference" "D30"
 			(at 39.37 85.0899 90)
 			(effects
 				(font
@@ -12510,7 +12510,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D31")
+					(reference "D30")
 					(unit 1)
 				)
 			)
@@ -12662,7 +12662,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b7252170-2820-4b5c-be32-25ed77a38b45")
-		(property "Reference" "D77"
+		(property "Reference" "D76"
 			(at 161.29 149.8599 90)
 			(effects
 				(font
@@ -12734,7 +12734,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D77")
+					(reference "D76")
 					(unit 1)
 				)
 			)
@@ -12886,7 +12886,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ba9bca5c-e6b9-450e-a85c-51f03c66d77c")
-		(property "Reference" "D65"
+		(property "Reference" "D64"
 			(at 140.97 128.2699 90)
 			(effects
 				(font
@@ -12958,7 +12958,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D65")
+					(reference "D64")
 					(unit 1)
 				)
 			)
@@ -13110,7 +13110,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c26610be-8b80-4d0f-8fc1-8633d48913f3")
-		(property "Reference" "D28"
+		(property "Reference" "D27"
 			(at 303.53 63.4999 90)
 			(effects
 				(font
@@ -13182,7 +13182,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D28")
+					(reference "D27")
 					(unit 1)
 				)
 			)
@@ -13198,7 +13198,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c3d78e23-cdb7-4c13-b6cd-84ced587fbcc")
-		(property "Reference" "D5"
+		(property "Reference" "D4"
 			(at 100.33 41.9099 90)
 			(effects
 				(font
@@ -13270,7 +13270,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D5")
+					(reference "D4")
 					(unit 1)
 				)
 			)
@@ -13286,7 +13286,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c48128b1-2cf0-4c5e-9f8f-cff9d4c34327")
-		(property "Reference" "D33"
+		(property "Reference" "D32"
 			(at 80.01 85.0899 90)
 			(effects
 				(font
@@ -13358,7 +13358,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D33")
+					(reference "D32")
 					(unit 1)
 				)
 			)
@@ -13510,7 +13510,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c5aaa1d7-1bdf-47cd-880f-9ecea447e43e")
-		(property "Reference" "D78"
+		(property "Reference" "D77"
 			(at 242.57 149.8599 90)
 			(effects
 				(font
@@ -13582,7 +13582,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D78")
+					(reference "D77")
 					(unit 1)
 				)
 			)
@@ -13666,7 +13666,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cc70cf9c-53a4-41f6-9759-58fc8300dde5")
-		(property "Reference" "D8"
+		(property "Reference" "D7"
 			(at 161.29 41.9099 90)
 			(effects
 				(font
@@ -13738,7 +13738,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D8")
+					(reference "D7")
 					(unit 1)
 				)
 			)
@@ -13890,7 +13890,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cf35e2a7-d872-4221-b121-a1df09909ac0")
-		(property "Reference" "D37"
+		(property "Reference" "D36"
 			(at 161.29 85.0899 90)
 			(effects
 				(font
@@ -13962,7 +13962,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D37")
+					(reference "D36")
 					(unit 1)
 				)
 			)
@@ -13978,7 +13978,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cfa883e2-769c-490e-badc-10fbdaa2b91c")
-		(property "Reference" "D27"
+		(property "Reference" "D26"
 			(at 262.89 63.4999 90)
 			(effects
 				(font
@@ -14050,7 +14050,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D27")
+					(reference "D26")
 					(unit 1)
 				)
 			)
@@ -14066,7 +14066,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d15c17dd-d05a-4ba7-a10f-0adacf459b9d")
-		(property "Reference" "D32"
+		(property "Reference" "D31"
 			(at 59.69 85.0899 90)
 			(effects
 				(font
@@ -14138,7 +14138,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D32")
+					(reference "D31")
 					(unit 1)
 				)
 			)
@@ -14154,7 +14154,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d33da7a7-1263-437d-b7db-95b42ad3fb8d")
-		(property "Reference" "D24"
+		(property "Reference" "D23"
 			(at 201.93 63.4999 90)
 			(effects
 				(font
@@ -14226,7 +14226,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D24")
+					(reference "D23")
 					(unit 1)
 				)
 			)
@@ -14378,7 +14378,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d8ac237d-b3e5-4a47-aeca-78b2ea3c8a61")
-		(property "Reference" "D43"
+		(property "Reference" "D42"
 			(at 303.53 85.0899 90)
 			(effects
 				(font
@@ -14450,7 +14450,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D43")
+					(reference "D42")
 					(unit 1)
 				)
 			)
@@ -14670,7 +14670,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dd8507a8-d629-4a47-ac97-16439d735481")
-		(property "Reference" "D29"
+		(property "Reference" "D28"
 			(at 323.85 63.4999 90)
 			(effects
 				(font
@@ -14742,7 +14742,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D29")
+					(reference "D28")
 					(unit 1)
 				)
 			)
@@ -14758,7 +14758,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "df748f4b-bfcd-405f-b3ab-61c8de96691a")
-		(property "Reference" "D76"
+		(property "Reference" "D75"
 			(at 80.01 149.8599 90)
 			(effects
 				(font
@@ -14830,7 +14830,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D76")
+					(reference "D75")
 					(unit 1)
 				)
 			)
@@ -15050,7 +15050,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e698eb64-6df3-4c11-b75e-6400e2282f77")
-		(property "Reference" "D30"
+		(property "Reference" "D29"
 			(at 341.63 63.4999 90)
 			(effects
 				(font
@@ -15122,7 +15122,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D30")
+					(reference "D29")
 					(unit 1)
 				)
 			)
@@ -15274,7 +15274,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e7efcc6c-5d98-4616-aa70-69f277439dda")
-		(property "Reference" "D42"
+		(property "Reference" "D41"
 			(at 262.89 85.0899 90)
 			(effects
 				(font
@@ -15346,7 +15346,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D42")
+					(reference "D41")
 					(unit 1)
 				)
 			)
@@ -15430,7 +15430,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ed2fcf58-201a-4043-a630-9774b435af94")
-		(property "Reference" "D23"
+		(property "Reference" "D22"
 			(at 181.61 63.4999 90)
 			(effects
 				(font
@@ -15502,7 +15502,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D23")
+					(reference "D22")
 					(unit 1)
 				)
 			)
@@ -15654,7 +15654,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f7d59c8a-5f55-41c5-9a95-249cea7070ab")
-		(property "Reference" "D21"
+		(property "Reference" "D20"
 			(at 140.97 63.4999 90)
 			(effects
 				(font
@@ -15726,7 +15726,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D21")
+					(reference "D20")
 					(unit 1)
 				)
 			)
@@ -15742,7 +15742,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fb9f4ea3-eb1f-4ebc-9e66-95994cf9c181")
-		(property "Reference" "D39"
+		(property "Reference" "D38"
 			(at 201.93 85.0899 90)
 			(effects
 				(font
@@ -15814,7 +15814,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6/bd42d3ac-e0b3-4b62-91b8-0bfd618707b9"
-					(reference "D39")
+					(reference "D38")
 					(unit 1)
 				)
 			)
