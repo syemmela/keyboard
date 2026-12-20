@@ -3328,7 +3328,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 300.99 43.18 0)
 			(effects
 				(font
@@ -3414,7 +3414,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-2U"
 			(at 326.39 55.88 0)
 			(effects
 				(font
@@ -3482,7 +3482,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 344.17 120.65 0)
 			(effects
 				(font
@@ -3550,7 +3550,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 265.43 99.06 0)
 			(effects
 				(font
@@ -3618,7 +3618,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 204.47 99.06 0)
 			(effects
 				(font
@@ -3686,7 +3686,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 123.19 34.29 0)
 			(effects
 				(font
@@ -3756,7 +3756,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 97.79 86.36 0)
 			(effects
 				(font
@@ -3844,7 +3844,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 77.47 64.77 0)
 			(effects
 				(font
@@ -3930,7 +3930,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 123.19 120.65 0)
 			(effects
 				(font
@@ -4000,7 +4000,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 158.75 129.54 0)
 			(effects
 				(font
@@ -4086,7 +4086,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 62.23 77.47 0)
 			(effects
 				(font
@@ -4156,7 +4156,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 240.03 86.36 0)
 			(effects
 				(font
@@ -4242,7 +4242,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 245.11 34.29 0)
 			(effects
 				(font
@@ -4310,7 +4310,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 163.83 77.47 0)
 			(effects
 				(font
@@ -4378,7 +4378,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 344.17 99.06 0)
 			(effects
 				(font
@@ -4448,7 +4448,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 179.07 86.36 0)
 			(effects
 				(font
@@ -4536,7 +4536,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 158.75 107.95 0)
 			(effects
 				(font
@@ -4624,7 +4624,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 179.07 129.54 0)
 			(effects
 				(font
@@ -4712,7 +4712,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 240.03 64.77 0)
 			(effects
 				(font
@@ -4798,7 +4798,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 184.15 55.88 0)
 			(effects
 				(font
@@ -4866,7 +4866,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 344.17 142.24 0)
 			(effects
 				(font
@@ -4936,7 +4936,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 339.09 107.95 0)
 			(effects
 				(font
@@ -5024,7 +5024,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 321.31 151.13 0)
 			(effects
 				(font
@@ -5110,7 +5110,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 326.39 120.65 0)
 			(effects
 				(font
@@ -5180,7 +5180,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 240.03 43.18 0)
 			(effects
 				(font
@@ -5266,7 +5266,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 245.11 99.06 0)
 			(effects
 				(font
@@ -5336,7 +5336,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 57.15 43.18 0)
 			(effects
 				(font
@@ -5422,7 +5422,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 82.55 77.47 0)
 			(effects
 				(font
@@ -5492,7 +5492,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 36.83 129.54 0)
 			(effects
 				(font
@@ -5580,7 +5580,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 77.47 43.18 0)
 			(effects
 				(font
@@ -5666,7 +5666,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 224.79 34.29 0)
 			(effects
 				(font
@@ -5734,7 +5734,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 245.11 120.65 0)
 			(effects
 				(font
@@ -5804,7 +5804,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 321.31 129.54 0)
 			(effects
 				(font
@@ -5892,7 +5892,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 77.47 107.95 0)
 			(effects
 				(font
@@ -5980,7 +5980,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 36.83 64.77 0)
 			(effects
 				(font
@@ -6068,7 +6068,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 240.03 129.54 0)
 			(effects
 				(font
@@ -6156,7 +6156,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 138.43 43.18 0)
 			(effects
 				(font
@@ -6242,7 +6242,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 224.79 77.47 0)
 			(effects
 				(font
@@ -6310,7 +6310,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1.25U"
 			(at 265.43 142.24 0)
 			(effects
 				(font
@@ -6380,7 +6380,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 138.43 107.95 0)
 			(effects
 				(font
@@ -6468,7 +6468,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 179.07 43.18 0)
 			(effects
 				(font
@@ -6556,7 +6556,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 36.83 151.13 0)
 			(effects
 				(font
@@ -6644,7 +6644,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 158.75 64.77 0)
 			(effects
 				(font
@@ -6732,7 +6732,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 321.31 107.95 0)
 			(effects
 				(font
@@ -6818,7 +6818,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 265.43 77.47 0)
 			(effects
 				(font
@@ -6886,7 +6886,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 102.87 34.29 0)
 			(effects
 				(font
@@ -6956,7 +6956,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 260.35 107.95 0)
 			(effects
 				(font
@@ -7044,7 +7044,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 199.39 129.54 0)
 			(effects
 				(font
@@ -7132,7 +7132,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 260.35 43.18 0)
 			(effects
 				(font
@@ -7220,7 +7220,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 260.35 151.13 0)
 			(effects
 				(font
@@ -7308,7 +7308,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 240.03 107.95 0)
 			(effects
 				(font
@@ -7396,7 +7396,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 219.71 107.95 0)
 			(effects
 				(font
@@ -7482,7 +7482,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 344.17 77.47 0)
 			(effects
 				(font
@@ -7552,7 +7552,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 321.31 86.36 0)
 			(effects
 				(font
@@ -7638,7 +7638,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 62.23 34.29 0)
 			(effects
 				(font
@@ -7706,7 +7706,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 82.55 34.29 0)
 			(effects
 				(font
@@ -7774,7 +7774,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 224.79 99.06 0)
 			(effects
 				(font
@@ -7844,7 +7844,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 280.67 151.13 0)
 			(effects
 				(font
@@ -7932,7 +7932,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 339.09 151.13 0)
 			(effects
 				(font
@@ -8018,7 +8018,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-6.5U"
 			(at 163.83 142.24 0)
 			(effects
 				(font
@@ -8088,7 +8088,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 300.99 151.13 0)
 			(effects
 				(font
@@ -8176,7 +8176,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 57.15 64.77 0)
 			(effects
 				(font
@@ -8262,7 +8262,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 326.39 142.24 0)
 			(effects
 				(font
@@ -8330,7 +8330,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 224.79 55.88 0)
 			(effects
 				(font
@@ -8400,7 +8400,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 339.09 129.54 0)
 			(effects
 				(font
@@ -8486,7 +8486,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 41.91 55.88 0)
 			(effects
 				(font
@@ -8554,7 +8554,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 102.87 120.65 0)
 			(effects
 				(font
@@ -8622,7 +8622,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 184.15 34.29 0)
 			(effects
 				(font
@@ -8692,7 +8692,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 118.11 64.77 0)
 			(effects
 				(font
@@ -8780,7 +8780,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 179.07 107.95 0)
 			(effects
 				(font
@@ -8866,7 +8866,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 184.15 99.06 0)
 			(effects
 				(font
@@ -8934,7 +8934,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 265.43 34.29 0)
 			(effects
 				(font
@@ -9002,7 +9002,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 143.51 55.88 0)
 			(effects
 				(font
@@ -9072,7 +9072,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 36.83 43.18 0)
 			(effects
 				(font
@@ -9158,7 +9158,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 184.15 120.65 0)
 			(effects
 				(font
@@ -9228,7 +9228,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 280.67 43.18 0)
 			(effects
 				(font
@@ -9316,7 +9316,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 219.71 64.77 0)
 			(effects
 				(font
@@ -9404,7 +9404,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 57.15 107.95 0)
 			(effects
 				(font
@@ -9490,7 +9490,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 285.75 34.29 0)
 			(effects
 				(font
@@ -9560,7 +9560,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 300.99 129.54 0)
 			(effects
 				(font
@@ -9646,7 +9646,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1.5U"
 			(at 41.91 99.06 0)
 			(effects
 				(font
@@ -9716,7 +9716,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 219.71 43.18 0)
 			(effects
 				(font
@@ -9804,7 +9804,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 97.79 129.54 0)
 			(effects
 				(font
@@ -9890,7 +9890,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1.5U"
 			(at 41.91 142.24 0)
 			(effects
 				(font
@@ -9958,7 +9958,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 143.51 77.47 0)
 			(effects
 				(font
@@ -10028,7 +10028,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 57.15 151.13 0)
 			(effects
 				(font
@@ -10114,7 +10114,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 265.43 55.88 0)
 			(effects
 				(font
@@ -10184,7 +10184,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 36.83 107.95 0)
 			(effects
 				(font
@@ -10270,7 +10270,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 204.47 77.47 0)
 			(effects
 				(font
@@ -10340,7 +10340,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 339.09 86.36 0)
 			(effects
 				(font
@@ -10426,7 +10426,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 102.87 55.88 0)
 			(effects
 				(font
@@ -10494,7 +10494,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-2.25U"
 			(at 326.39 99.06 0)
 			(effects
 				(font
@@ -10564,7 +10564,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 97.79 64.77 0)
 			(effects
 				(font
@@ -10650,7 +10650,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 163.83 120.65 0)
 			(effects
 				(font
@@ -10718,7 +10718,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 224.79 120.65 0)
 			(effects
 				(font
@@ -10788,7 +10788,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 118.11 129.54 0)
 			(effects
 				(font
@@ -10874,7 +10874,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1.5U"
 			(at 326.39 77.47 0)
 			(effects
 				(font
@@ -10944,7 +10944,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 138.43 86.36 0)
 			(effects
 				(font
@@ -11030,7 +11030,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 82.55 99.06 0)
 			(effects
 				(font
@@ -11100,7 +11100,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 57.15 129.54 0)
 			(effects
 				(font
@@ -11188,7 +11188,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 219.71 129.54 0)
 			(effects
 				(font
@@ -11276,7 +11276,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 199.39 43.18 0)
 			(effects
 				(font
@@ -11362,7 +11362,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 285.75 142.24 0)
 			(effects
 				(font
@@ -11430,7 +11430,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 143.51 120.65 0)
 			(effects
 				(font
@@ -11500,7 +11500,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 199.39 107.95 0)
 			(effects
 				(font
@@ -11586,7 +11586,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 204.47 55.88 0)
 			(effects
 				(font
@@ -11656,7 +11656,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 118.11 107.95 0)
 			(effects
 				(font
@@ -11744,7 +11744,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 118.11 43.18 0)
 			(effects
 				(font
@@ -11832,7 +11832,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 219.71 86.36 0)
 			(effects
 				(font
@@ -11918,7 +11918,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 41.91 34.29 0)
 			(effects
 				(font
@@ -11986,7 +11986,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1.25U"
 			(at 62.23 142.24 0)
 			(effects
 				(font
@@ -12056,7 +12056,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 97.79 107.95 0)
 			(effects
 				(font
@@ -12142,7 +12142,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 123.19 77.47 0)
 			(effects
 				(font
@@ -12210,7 +12210,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 62.23 99.06 0)
 			(effects
 				(font
@@ -12280,7 +12280,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 77.47 129.54 0)
 			(effects
 				(font
@@ -12368,7 +12368,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 118.11 86.36 0)
 			(effects
 				(font
@@ -12456,7 +12456,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 36.83 86.36 0)
 			(effects
 				(font
@@ -12542,7 +12542,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 143.51 99.06 0)
 			(effects
 				(font
@@ -12610,7 +12610,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 344.17 55.88 0)
 			(effects
 				(font
@@ -12680,7 +12680,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 158.75 151.13 0)
 			(effects
 				(font
@@ -12766,7 +12766,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 102.87 77.47 0)
 			(effects
 				(font
@@ -12834,7 +12834,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 123.19 99.06 0)
 			(effects
 				(font
@@ -12904,7 +12904,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 138.43 129.54 0)
 			(effects
 				(font
@@ -12990,7 +12990,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 245.11 55.88 0)
 			(effects
 				(font
@@ -13058,7 +13058,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1.5U"
 			(at 82.55 142.24 0)
 			(effects
 				(font
@@ -13128,7 +13128,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 300.99 64.77 0)
 			(effects
 				(font
@@ -13216,7 +13216,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 97.79 43.18 0)
 			(effects
 				(font
@@ -13304,7 +13304,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 77.47 86.36 0)
 			(effects
 				(font
@@ -13390,7 +13390,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 62.23 120.65 0)
 			(effects
 				(font
@@ -13458,7 +13458,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 204.47 34.29 0)
 			(effects
 				(font
@@ -13528,7 +13528,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 240.03 151.13 0)
 			(effects
 				(font
@@ -13614,7 +13614,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 82.55 120.65 0)
 			(effects
 				(font
@@ -13684,7 +13684,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 158.75 43.18 0)
 			(effects
 				(font
@@ -13770,7 +13770,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1.5U"
 			(at 41.91 77.47 0)
 			(effects
 				(font
@@ -13838,7 +13838,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 306.07 77.47 0)
 			(effects
 				(font
@@ -13908,7 +13908,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 158.75 86.36 0)
 			(effects
 				(font
@@ -13996,7 +13996,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 260.35 64.77 0)
 			(effects
 				(font
@@ -14084,7 +14084,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 57.15 86.36 0)
 			(effects
 				(font
@@ -14172,7 +14172,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 199.39 64.77 0)
 			(effects
 				(font
@@ -14258,7 +14258,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 306.07 55.88 0)
 			(effects
 				(font
@@ -14326,7 +14326,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 163.83 34.29 0)
 			(effects
 				(font
@@ -14396,7 +14396,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 300.99 86.36 0)
 			(effects
 				(font
@@ -14482,7 +14482,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 143.51 34.29 0)
 			(effects
 				(font
@@ -14550,7 +14550,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 306.07 34.29 0)
 			(effects
 				(font
@@ -14618,7 +14618,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 245.11 77.47 0)
 			(effects
 				(font
@@ -14688,7 +14688,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 321.31 64.77 0)
 			(effects
 				(font
@@ -14776,7 +14776,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 77.47 151.13 0)
 			(effects
 				(font
@@ -14862,7 +14862,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 245.11 142.24 0)
 			(effects
 				(font
@@ -14930,7 +14930,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 82.55 55.88 0)
 			(effects
 				(font
@@ -14998,7 +14998,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 163.83 99.06 0)
 			(effects
 				(font
@@ -15068,7 +15068,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 339.09 64.77 0)
 			(effects
 				(font
@@ -15154,7 +15154,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 123.19 55.88 0)
 			(effects
 				(font
@@ -15222,7 +15222,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 163.83 55.88 0)
 			(effects
 				(font
@@ -15292,7 +15292,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 260.35 86.36 0)
 			(effects
 				(font
@@ -15378,7 +15378,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 62.23 55.88 0)
 			(effects
 				(font
@@ -15448,7 +15448,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 179.07 64.77 0)
 			(effects
 				(font
@@ -15534,7 +15534,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 102.87 99.06 0)
 			(effects
 				(font
@@ -15602,7 +15602,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-2.25U"
 			(at 41.91 120.65 0)
 			(effects
 				(font
@@ -15672,7 +15672,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 138.43 64.77 0)
 			(effects
 				(font
@@ -15760,7 +15760,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 199.39 86.36 0)
 			(effects
 				(font
@@ -15846,7 +15846,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1.75U"
 			(at 306.07 120.65 0)
 			(effects
 				(font
@@ -15914,7 +15914,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 306.07 142.24 0)
 			(effects
 				(font
@@ -15982,7 +15982,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 204.47 120.65 0)
 			(effects
 				(font
@@ -16050,7 +16050,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 184.15 77.47 0)
 			(effects
 				(font
