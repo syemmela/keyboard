@@ -3160,8 +3160,24 @@
 		(uuid "fb87ece7-878d-4ade-b3aa-151996bd3d94")
 	)
 	(no_connect
+		(at 212.09 48.26)
+		(uuid "03bf5c31-5200-490c-b922-47eafb7bf3c8")
+	)
+	(no_connect
+		(at 156.21 73.66)
+		(uuid "38246860-8a7e-4440-84ba-6817a2a56c99")
+	)
+	(no_connect
+		(at 212.09 33.02)
+		(uuid "3c24d13f-2e32-4b6a-83bb-ee7ba993fbb0")
+	)
+	(no_connect
 		(at 67.31 80.01)
 		(uuid "ea7e65e3-3085-4897-ad6e-e37083b61d13")
+	)
+	(no_connect
+		(at 179.07 81.28)
+		(uuid "f310a855-ba01-4baf-9849-886f5e97456b")
 	)
 	(wire
 		(pts
@@ -4032,6 +4048,16 @@
 			(type default)
 		)
 		(uuid "df326740-3302-4644-b799-4593b9cc25e3")
+	)
+	(wire
+		(pts
+			(xy 223.52 29.21) (xy 223.52 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5cfba62-9653-4e3a-8711-893bd34c6280")
 	)
 	(wire
 		(pts
@@ -5114,7 +5140,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "0e4134a8-d675-4a39-a777-03b7e9c0d6a9")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR012"
 			(at 218.44 97.79 0)
 			(effects
 				(font
@@ -5164,7 +5190,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6"
-					(reference "#PWR011")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -5663,7 +5689,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "3d2c4d7e-fda5-4163-9ccb-be1a7efe4180")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR010"
 			(at 63.5 85.09 0)
 			(effects
 				(font
@@ -5713,7 +5739,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6"
-					(reference "#PWR016")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -5798,7 +5824,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "64b3e1c9-29be-46e3-9ae0-1d2cf85f28e3")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR014"
 			(at 114.3 127 0)
 			(effects
 				(font
@@ -5848,7 +5874,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6"
-					(reference "#PWR013")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -7269,7 +7295,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ceb62ed0-fb41-4c28-a7b0-fd1d48157aa7")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR015"
 			(at 218.44 132.08 0)
 			(effects
 				(font
@@ -7319,7 +7345,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6"
-					(reference "#PWR014")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -7335,7 +7361,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e2e6c269-df6b-43da-8160-6e95d1e2d0a6")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR011"
 			(at 154.94 91.44 0)
 			(effects
 				(font
@@ -7385,7 +7411,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6"
-					(reference "#PWR010")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -7468,7 +7494,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e9206f91-05d2-4b33-a03a-f7f075bec99e")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR013"
 			(at 60.96 110.49 0)
 			(effects
 				(font
@@ -7518,7 +7544,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6"
-					(reference "#PWR012")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -7534,7 +7560,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f0f569a3-3cdf-4a70-985d-92b2ba163f89")
-		(property "Reference" "#PWR015"
+		(property "Reference" "#PWR016"
 			(at 78.74 165.1 0)
 			(effects
 				(font
@@ -7584,7 +7610,7 @@
 		(instances
 			(project "keyboard"
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6"
-					(reference "#PWR015")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -7592,7 +7618,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 223.52 30.48 0)
+		(at 223.52 29.21 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7601,7 +7627,7 @@
 		(fields_autoplaced yes)
 		(uuid "f59d5e80-e532-4619-ba44-56aca397371b")
 		(property "Reference" "#PWR02"
-			(at 223.52 34.29 0)
+			(at 223.52 33.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7610,7 +7636,7 @@
 			)
 		)
 		(property "Value" "VCC"
-			(at 223.52 25.4 0)
+			(at 223.52 24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7618,7 +7644,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 223.52 30.48 0)
+			(at 223.52 29.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7627,7 +7653,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 223.52 30.48 0)
+			(at 223.52 29.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7636,7 +7662,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 223.52 30.48 0)
+			(at 223.52 29.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
