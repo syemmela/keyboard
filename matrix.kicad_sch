@@ -6310,7 +6310,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Alps_Solderable:Alps-Solderable-1.25U"
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
 			(at 265.43 142.24 0)
 			(effects
 				(font
@@ -8018,7 +8018,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Alps_Solderable:Alps-Solderable-6.5U"
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-6.25U"
 			(at 163.83 142.24 0)
 			(effects
 				(font
@@ -9646,7 +9646,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Alps_Solderable:Alps-Solderable-1.5U"
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1.75U"
 			(at 41.91 99.06 0)
 			(effects
 				(font
@@ -9890,7 +9890,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Alps_Solderable:Alps-Solderable-1.5U"
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1.25U"
 			(at 41.91 142.24 0)
 			(effects
 				(font
@@ -13058,7 +13058,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Alps_Solderable:Alps-Solderable-1.5U"
+		(property "Footprint" "Alps_Solderable:Alps-Solderable-1.25U"
 			(at 82.55 142.24 0)
 			(effects
 				(font
