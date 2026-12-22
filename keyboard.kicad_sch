@@ -6305,7 +6305,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7af826ac-931a-4f4e-b1af-722b2894efab")
-		(property "Reference" "SW1"
+		(property "Reference" "B1"
 			(at 167.64 66.04 0)
 			(effects
 				(font
@@ -6321,7 +6321,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Alps_Solderable:Alps-Solderable-1U"
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_SKQG_WithStem"
 			(at 149.86 76.2 0)
 			(effects
 				(font
@@ -6363,7 +6363,7 @@
 		(instances
 			(project ""
 				(path "/ff431847-ef7f-4663-8cdc-06094ec562b6"
-					(reference "SW1")
+					(reference "B1")
 					(unit 1)
 				)
 			)
